@@ -1,0 +1,26 @@
+@import url('https://fonts.googleapis.com/css2?family=Pacifico&family=Nunito:wght@400;600;700;800;900&display=swap');
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  background: #FFF0F5;
+  font-family: 'Nunito', sans-serif;
+}
+.hero-flower {
+  display: block;
+  position: absolute;
+}
+
+@media (max-width: 640px) {
+  .hero-flower {
+    display: none;
+  }
+}
